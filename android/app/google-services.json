@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1063277773070",
+    "project_id": "mtm-new-design",
+    "storage_bucket": "mtm-new-design.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1063277773070:android:fe119597a22f564a0b575f",
+        "android_client_info": {
+          "package_name": "com.mtm_new_design"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBj2agIkyndb0wpvCHn82cMP0DnE51FNd4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

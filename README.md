@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # sc_new_vms
 
 A new Flutter project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# myProjet 
+<h1>this is my first project<h1>
+>>>>>>> 72200a5e5ff2d0ba63f1e08c8d28bf9dc961b98f
